@@ -1,0 +1,18 @@
+{
+  "ppo_weights": [
+    2.0,
+    2.0,
+    2.0,
+    1.3300000000000003,
+    1.7700000000000007
+  ],
+  "dqn_weights": [
+    2.0,
+    2.0
+  ],
+  "total_signals": 3444,
+  "training_episodes": 1100,
+  "real_training_episodes": 0,
+  "state_dim": 25,
+  "version": "5.0"
+}

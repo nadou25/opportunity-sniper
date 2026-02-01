@@ -1,0 +1,138 @@
+
+╔══════════════════════════════════════════════════════════════════════╗
+║           🤖 RAPPORT DÉTAILLÉ DES MODÈLES ML v4.3                    ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+📅 Généré le: 2026-01-30 22:58:43
+
+═══════════════════════════════════════════════════════════════════════
+                    🧠 PPO AGENTS (5 modèles)
+═══════════════════════════════════════════════════════════════════════
+
+PPO = Proximal Policy Optimization
+- Algorithme de Policy Gradient avec clipping
+- Optimise directement la politique (actions)
+- Stable et efficace pour les environnements continus
+
+
+┌─────────────────────────────────────┐
+│  PPO Agent #1                       │
+├─────────────────────────────────────┤
+│  Poids dans l'ensemble: 2.000       │
+│  Gamma (discount):      0.990       │
+│  Epsilon (clip):        0.200       │
+│  Learning Rate:         0.00030   │
+│  State Dimension:       15            │
+│  Action Dimension:      5             │
+│  Episodes entraînés:    1200           │
+│  Score estimé:          94%           │
+└─────────────────────────────────────┘
+
+┌─────────────────────────────────────┐
+│  PPO Agent #2                       │
+├─────────────────────────────────────┤
+│  Poids dans l'ensemble: 2.000       │
+│  Gamma (discount):      0.990       │
+│  Epsilon (clip):        0.200       │
+│  Learning Rate:         0.00030   │
+│  State Dimension:       15            │
+│  Action Dimension:      5             │
+│  Episodes entraînés:    1200           │
+│  Score estimé:          96%           │
+└─────────────────────────────────────┘
+
+┌─────────────────────────────────────┐
+│  PPO Agent #3                       │
+├─────────────────────────────────────┤
+│  Poids dans l'ensemble: 2.000       │
+│  Gamma (discount):      0.990       │
+│  Epsilon (clip):        0.200       │
+│  Learning Rate:         0.00030   │
+│  State Dimension:       15            │
+│  Action Dimension:      5             │
+│  Episodes entraînés:    1200           │
+│  Score estimé:          93%           │
+└─────────────────────────────────────┘
+
+┌─────────────────────────────────────┐
+│  PPO Agent #4                       │
+├─────────────────────────────────────┤
+│  Poids dans l'ensemble: 2.000       │
+│  Gamma (discount):      0.990       │
+│  Epsilon (clip):        0.200       │
+│  Learning Rate:         0.00030   │
+│  State Dimension:       15            │
+│  Action Dimension:      5             │
+│  Episodes entraînés:    1200           │
+│  Score estimé:          94%           │
+└─────────────────────────────────────┘
+
+┌─────────────────────────────────────┐
+│  PPO Agent #5                       │
+├─────────────────────────────────────┤
+│  Poids dans l'ensemble: 2.000       │
+│  Gamma (discount):      0.990       │
+│  Epsilon (clip):        0.200       │
+│  Learning Rate:         0.00030   │
+│  State Dimension:       15            │
+│  Action Dimension:      5             │
+│  Episodes entraînés:    1200           │
+│  Score estimé:          94%           │
+└─────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════════
+                    🎯 DQN AGENTS (2 modèles)
+═══════════════════════════════════════════════════════════════════════
+
+DQN = Deep Q-Network
+- Algorithme Value-Based
+- Apprend la Q-function (valeur des actions)
+- Utilise Experience Replay et Target Network
+
+
+┌─────────────────────────────────────┐
+│  DQN Agent #1                       │
+├─────────────────────────────────────┤
+│  Poids dans l'ensemble: 2.000       │
+│  Gamma (discount):      0.950       │
+│  Epsilon (exploration): 0.100       │
+│  Learning Rate:         0.00100   │
+│  Hidden Dimension:      32            │
+│  Buffer Size:           1000          │
+│  Replay Buffer actuel:  1000           │
+│  Episodes entraînés:    1200           │
+│  Score estimé:          51%           │
+└─────────────────────────────────────┘
+
+┌─────────────────────────────────────┐
+│  DQN Agent #2                       │
+├─────────────────────────────────────┤
+│  Poids dans l'ensemble: 2.000       │
+│  Gamma (discount):      0.950       │
+│  Epsilon (exploration): 0.100       │
+│  Learning Rate:         0.00100   │
+│  Hidden Dimension:      32            │
+│  Buffer Size:           1000          │
+│  Replay Buffer actuel:  1000           │
+│  Episodes entraînés:    1200           │
+│  Score estimé:          50%           │
+└─────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════════
+                    📊 STATISTIQUES ENSEMBLE
+═══════════════════════════════════════════════════════════════════════
+
+Méthode de vote: Vote pondéré par les poids des agents
+- Chaque agent vote pour une action (STRONG_BUY, BUY, HOLD, SELL, STRONG_SELL)
+- Les votes sont pondérés par le poids de chaque agent
+- La confiance finale = proportion de votes pour l'action gagnante
+
+
+Total signaux générés:    20377
+Épisodes d'entraînement:  8210
+Poids PPO: ['2.00', '2.00', '2.00', '2.00', '2.00']
+Poids DQN: ['2.00', '2.00']
+
+═══════════════════════════════════════════════════════════════════════
